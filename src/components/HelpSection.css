@@ -1,0 +1,44 @@
+.help-section {
+  padding: 120px 0;
+}
+
+.help-img {
+  width: 380px;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.help-section h2 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  line-height: 1.1;
+}
+
+.help-section p {
+  color: #666;
+  max-width: 400px;
+}
+
+.help-section a {
+  text-decoration: none;
+  color: black;
+  font-weight: 600;
+}
+
+@media (max-width:768px) {
+
+  .help-section {
+    text-align: center;
+  }
+
+  .help-img {
+    width: 250px;
+    height: 250px;
+    margin-bottom: 30px;
+  }
+
+  .help-section h2 {
+    font-size: 32px;
+  }
+}
